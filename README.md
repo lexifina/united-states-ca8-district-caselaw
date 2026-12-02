@@ -1,6 +1,6 @@
 # US case law: The federal district courts of the Eighth Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Eighth Circuit, United States, which global-law reads at `united-states/ca8-district/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Eighth Circuit, United States, which global-law reads at `united-states/federal/ca8-district/caselaw/`.
 
 Every published opinion of the federal district courts of the Eighth Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 30,011 decisions from 1802-03-23 to the end of the source (F. Supp., F. Supp. 2d, F., F.R.D., F. Supp. 3d, F. Cas., B.R., F.2d, Colo. L. Rep.).
